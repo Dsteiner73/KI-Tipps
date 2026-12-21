@@ -24,7 +24,23 @@ Die Zwischenfassung verliert Obergrenze, Einmaligkeit, Bedingung und offenen Ent
 
 Eine korrekte Wiedergabe belegt nur die Übereinstimmung mit dem Original. Prüfe vor einer Publikation zusätzlich den aktuellen Verfahrensstand.
 
-## Einsatz und weiterführende Informationen
+## Variante für Google NotebookLM
+
+Füge den folgenden Text als eigene Quelle «Original und Fassungen» in ein leeres Notebook ein.
+
+> Original: Die Kommission beantragt für 2027 einmalig bis zu CHF 80’000, sofern der Bund die Hälfte übernimmt. Der Parlamentsentscheid steht aus. Zwischenfassung: Die Kommission will CHF 80’000 für 2027. Kurzmeldung: Das Parlament bewilligt jährlich CHF 80’000.
+
+**Frage im Chat**
+
+```text
+Welche Aussagen der Kurzmeldung widersprechen dem Original? Zitiere für jeden Vergleich ausschliesslich das Original als Beleg.
+```
+
+Trenne die Fassungen in einzelne Quellen und wähle zuletzt allein das Original an. Kontrolliere, ob der Parlamentsentscheid weiterhin als offen erscheint.
+
+[Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
+
+## Hinweise für die anderen Plattformen und weitere Informationen
 
 Verwende in ChatGPT, Microsoft Copilot und Claude je einen neuen Chat mit denselben Falldaten. Prüfe die Ergebnisse am Original.
 

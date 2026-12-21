@@ -37,7 +37,23 @@ A kostet 12’000 + 5 × 4’000 = CHF 32’000. B kostet 20’000 + 5 × 2’00
 
 Bereits zusätzliche Migrationskosten von mehr als CHF 2’000 bei B gegenüber A würden die Rangfolge umkehren.
 
-## Einsatz und weiterführende Informationen
+## Variante für Google NotebookLM
+
+Füge den folgenden Text als eigene Quelle «Offerten» in ein leeres Notebook ein.
+
+> A kostet einmalig CHF 12’000 und jährlich CHF 4’000. B kostet einmalig CHF 20’000 und jährlich CHF 2’000. Alle Preise ohne MWST.
+
+**Frage im Chat**
+
+```text
+Extrahiere die Kosten je Anbieter mit Fundstelle. Welche Angaben zur Migration fehlen? Berechne danach die Kosten für fünf Jahre ohne Abzinsung.
+```
+
+Kontrolliere zuerst die vier Ausgangswerte und rechne anschliessend selbst nach. Ein Quellenverweis bestätigt keine Rechenoperation.
+
+[Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
+
+## Hinweise für die anderen Plattformen und weitere Informationen
 
 Für ChatGPT, Microsoft Copilot und Claude kannst du den Text direkt kopieren. Vergleiche die Antworten anhand des Kontrollbeispiels.
 

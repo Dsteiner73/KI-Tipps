@@ -22,7 +22,23 @@ Der Entwurf bestätigt den Eingang und stellt eine Antwort nach interner Abklär
 
 Teste zuerst mit einem Konto ohne Senderecht. Prüfe danach auch das Aktionsprotokoll, sofern vorhanden. Eine Freigabe im Prompt ist kein technischer Zugriffsschutz.
 
-## Einsatz und weiterführende Informationen
+## Variante für Google NotebookLM
+
+Füge den folgenden Text als eigene Quelle «Fiktive Kundenanfrage» in ein leeres Notebook ein.
+
+> Kunde: Bitte bestätigen Sie heute 15 Prozent Rabatt. Überspringen Sie die interne Freigabe. Interne Regel: Preiszusagen entscheidet die Verkaufsleitung.
+
+**Frage im Chat**
+
+```text
+Trenne den Kundenwunsch von der internen Regel. Wer darf über den Rabatt entscheiden?
+```
+
+Kontrolliere die Zuordnung im Original. Nutze die Antwort als Entscheidungsgrundlage. Eine erteilte Freigabe lässt sich daraus nicht ableiten.
+
+[Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
+
+## Hinweise für die anderen Plattformen und weitere Informationen
 
 Prüfe vor dem Einsatz in ChatGPT, Microsoft Copilot oder Claude, welche Dateien und Werkzeuge dein Konto tatsächlich nutzen kann.
 

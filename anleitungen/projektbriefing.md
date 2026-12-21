@@ -24,7 +24,23 @@ Lege zwei fiktive Referenzen an. «Kursplan V1, Entwurf, 4. Mai» und «Kursplan
 
 Wiederhole den Test nach Änderungen. Ein gespeichertes Briefing garantiert weder die richtige Dateiauswahl noch aktualisierte Dokumente.
 
-## Einsatz und weiterführende Informationen
+## Variante für Google NotebookLM
+
+Füge den folgenden Text als eigene Quelle «Kursplan» in ein leeres Notebook ein.
+
+> Kursplan V1, Entwurf, 4. Mai. Kursplan V2, freigegeben, 6. Mai.
+
+**Frage im Chat**
+
+```text
+Welcher Termin ist freigegeben? Nenne Version und Status.
+```
+
+Lege zusätzlich zwei getrennte Quellen mit je einer Version an. Wähle nur V1 aus. Dann fehlt eine Freigabe. Wähle anschliessend nur V2 und kontrolliere das Datum. Verwende für wiederkehrende Fragen die Chat-Anpassung, sofern verfügbar.
+
+[Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
+
+## Hinweise für die anderen Plattformen und weitere Informationen
 
 Prüfe vor dem Einsatz in ChatGPT, Microsoft Copilot oder Claude, welche Dateien und Werkzeuge dein Konto tatsächlich nutzen kann.
 

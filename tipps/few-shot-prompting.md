@@ -32,7 +32,23 @@ Neuer Fall: Vertrag geprüft, Unterschrift ausstehend. Formuliere nur die neue M
 
 Beispiele steuern die aktuelle Aufgabe. Sie belegen keine dauerhafte Änderung des Modells. Verwende erfundene Beispiele, wenn echte Texte vertraulich sind.
 
-## Einsatz und weiterführende Informationen
+## Variante für Google NotebookLM
+
+Füge den folgenden Text als eigene Quelle «Statusmeldung» in ein leeres Notebook ein.
+
+> Muster A: Die Offerte fehlt. Mia fragt am Montag nach. Muster B: Der Test ist abgeschlossen. Die Abnahme steht aus. Neuer Fall: Vertrag geprüft, Unterschrift ausstehend.
+
+**Frage im Chat**
+
+```text
+Welche Fakten gehören ausschliesslich zum neuen Fall? Gib sie in zwei kurzen Sätzen nach dem Muster wieder.
+```
+
+Prüfe, ob die Antwort irrtümlich Personen aus dem Muster nennt. Falls die Umformulierung scheitert, lasse nur die belegten Fakten extrahieren.
+
+[Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
+
+## Hinweise für die anderen Plattformen und weitere Informationen
 
 Für ChatGPT, Microsoft Copilot und Claude kannst du den Text direkt kopieren. Vergleiche die Antworten anhand des Kontrollbeispiels.
 

@@ -1,12 +1,18 @@
 # KI-Tipps · Aus der Praxis für die Praxis
 
-Wie erteilst du einer KI einen klaren Auftrag? Woran erkennst du, ob das Ergebnis stimmt? Hier findest du Übungen für ChatGPT, Microsoft Copilot und Claude sowie wiederverwendbare Arbeitsanweisungen von Dominik Steiner.
+Wie erteilst du einer KI einen klaren Auftrag? Woran erkennst du, ob das Ergebnis stimmt? Hier findest du Übungen für ChatGPT, Microsoft Copilot, Claude und Google NotebookLM sowie wiederverwendbare Arbeitsanweisungen von Dominik Steiner.
 
 **In fünf Minuten ausprobieren** Öffne die [sechs Grundregeln](grundlagen/prompting.md), kopiere den Auftrag zur Bibliothek und vergleiche die Antwort mit dem Beispiel. Für die [Gegenprobe](tipps/ki-widerspruch.md) brauchst du ebenfalls keine eigenen Daten.
 
+## [Google NotebookLM · Acht Empfehlungen für die Praxis](plattformen/notebooklm.md)
+
+Ein fiktiver Kursfall zeigt, wie du unterschiedliche Dokumentstände vergleichst, Quellen prüfst und aus denselben Unterlagen ein Quiz oder eine Audioübersicht erstellst. Für den Unterricht gibt es ein Bewertungsraster.
+
+Alle 15 Übungen enthalten eine eigene NotebookLM-Variante. Kopiere nur den angegebenen Quelltext ins Notebook und stelle die Frage separat im Chat. So bleibt die Kontrollantwort ausserhalb der Quellen.
+
 ## Lernpfad mit 15 Übungen
 
-Jede Übung enthält einen kopierbaren Auftrag mit fiktiven Daten und ein erwartetes Ergebnis. Probiere bei einem Produktvergleich dieselbe Aufgabe in einem neuen Chat aus. Bewerte die Antwort anhand der genannten Kriterien. Die Beispiele sind keine Leistungstests der Anbieter.
+Jede Übung enthält einen kopierbaren Auftrag mit fiktiven Daten und ein erwartetes Ergebnis. Vergleiche die Plattformen mit denselben Ausgangsdaten. Die NotebookLM-Fragen legen den Schwerpunkt auf Quellenarbeit. Bewerte die Antwort anhand der genannten Kriterien. Die Beispiele sind keine Leistungstests der Anbieter.
 
 ### Grundlagen und Vorlagen
 

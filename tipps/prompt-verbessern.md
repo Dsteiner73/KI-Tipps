@@ -25,7 +25,23 @@ Zeile 1 bleibt ein Vorschlag. Nur die Weiterführung ist beschlossen. Amir hat e
 
 Ersetze «beschliesst» durch «diskutiert». Jetzt darf kein Beschluss übrig bleiben. Wenn doch, präzisiere die Regel und wiederhole beide Fälle.
 
-## Einsatz und weiterführende Informationen
+## Variante für Google NotebookLM
+
+Füge den folgenden Text als eigene Quelle «Protokoll» in ein leeres Notebook ein.
+
+> 1. Lea schlägt einen zweiten Kurs vor. 2. Der Vorstand beschliesst, den ersten Kurs weiterzuführen. 3. Amir klärt den Raumbedarf bis 12. Juni.
+
+**Frage im Chat**
+
+```text
+Ordne jeder Ziffer einen Status zu. Belege jeden Beschluss mit dem entscheidenden Verb.
+```
+
+Ändere in einer zweiten Quelle «beschliesst» zu «diskutiert». Wähle jeweils nur eine Fassung aus und vergleiche den Status.
+
+[Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
+
+## Hinweise für die anderen Plattformen und weitere Informationen
 
 Verwende in ChatGPT, Microsoft Copilot und Claude je einen neuen Chat mit denselben Falldaten. Prüfe die Ergebnisse am Original.
 

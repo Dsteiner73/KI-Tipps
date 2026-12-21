@@ -20,7 +20,23 @@ Erstelle anhand dieses vollständig erfundenen Falls eine neutrale Vorlage für 
 
 Ein Kürzel kann zusammen mit Funktion und Ort eine Person erkennbar machen. Eine kostenpflichtige Lizenz allein beantwortet die Freigabefrage nicht. Diese Übung ersetzt keine Prüfung des konkreten Falls.
 
-## Einsatz und weiterführende Informationen
+## Variante für Google NotebookLM
+
+Füge den folgenden Text als eigene Quelle «Fiktive Stellvertretung» in ein leeres Notebook ein.
+
+> Eine Person ist im Juni abwesend. Das Team übernimmt die Anfragen über das gemeinsame Postfach.
+
+**Frage im Chat**
+
+```text
+Welche Angaben aus der Quelle braucht eine Stellvertretungsmeldung? Formuliere sie knapp.
+```
+
+Prüfe vor einer Freigabe sämtliche Notebook-Inhalte. Ein neutral formulierter Auszug sagt nichts über personenbezogene Daten in anderen Quellen aus.
+
+[Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
+
+## Hinweise für die anderen Plattformen und weitere Informationen
 
 Prüfe vor dem Einsatz in ChatGPT, Microsoft Copilot oder Claude, welche Dateien und Werkzeuge dein Konto tatsächlich nutzen kann.
 

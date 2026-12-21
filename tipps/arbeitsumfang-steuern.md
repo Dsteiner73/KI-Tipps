@@ -22,7 +22,23 @@ Der Vorstnad beantragt CHF 8’000. Die Beilage nennt CHF 8’500.
 
 Ein kurzer Prompt begrenzt keine technischen Zugriffsrechte. Prüfe bei verbundenen Diensten die Berechtigungen separat.
 
-## Einsatz und weiterführende Informationen
+## Variante für Google NotebookLM
+
+Füge den folgenden Text als eigene Quelle «Protokoll und Beilage» in ein leeres Notebook ein.
+
+> Der Vorstnad beantragt CHF 8’000. Die Beilage nennt CHF 8’500.
+
+**Frage im Chat**
+
+```text
+Stelle beide Beträge mit ihrem jeweiligen Bezug gegenüber. Welche Rückfrage ist vor der Korrektur erforderlich?
+```
+
+Ein Tippfehler lässt sich beheben. Die Differenz von CHF 500 bleibt bis zur Klärung offen.
+
+[Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
+
+## Hinweise für die anderen Plattformen und weitere Informationen
 
 Prüfe vor dem Einsatz in ChatGPT, Microsoft Copilot oder Claude, welche Dateien und Werkzeuge dein Konto tatsächlich nutzen kann.
 

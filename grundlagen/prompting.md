@@ -27,7 +27,23 @@ Verfasse für das Publikum einen Aushang mit höchstens 35 Wörtern. Beginne mit
 
 Ein erfundener Öffnungstermin wäre auch in einem sprachlich perfekten Text ein Fehler. Bei einfachen Aufträgen reicht ein Satz.
 
-## Einsatz und weiterführende Informationen
+## Variante für Google NotebookLM
+
+Füge den folgenden Text als eigene Quelle «Schliessung» in ein leeres Notebook ein.
+
+> Am 8. Mai bleibt die Bibliothek wegen Inventur geschlossen. Die Rückgabebox bleibt zugänglich.
+
+**Frage im Chat**
+
+```text
+Welche Angaben sind für den Aushang belegt? Formuliere daraus eine Mitteilung mit höchstens 35 Wörtern.
+```
+
+Prüfe, ob die Antwort einen unbelegten Wiedereröffnungstermin nennt.
+
+[Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
+
+## Hinweise für die anderen Plattformen und weitere Informationen
 
 Für ChatGPT, Microsoft Copilot und Claude kannst du den Text direkt kopieren. Vergleiche die Antworten anhand des Kontrollbeispiels.
 

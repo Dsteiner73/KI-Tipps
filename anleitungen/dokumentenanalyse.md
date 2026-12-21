@@ -26,7 +26,23 @@ Samstag gehört zum verlangten Support. Das Preisblatt sieht dafür eine separat
 
 Teste bei langen Dateien zusätzlich eine bekannte Passage am Ende und eine Tabellenzeile. Eine gefundene Stichprobe belegt keine vollständige Erfassung.
 
-## Einsatz und weiterführende Informationen
+## Variante für Google NotebookLM
+
+Füge den folgenden Text als eigene Quelle «Pflichtenheft und Preisblatt» in ein leeres Notebook ein.
+
+> Pflichtenheft V2 § 4 verlangt Support Montag bis Samstag. Preisblatt V2 Ziffer 3 umfasst Montag bis Freitag im Grundpreis und Samstag nach Aufwand. Vertragsentwurf § 8 verweist auf Beilage C.
+
+**Frage im Chat**
+
+```text
+Welche Quelle regelt die Verfügbarkeit und welche die Verrechnung? Welche referenzierte Unterlage fehlt?
+```
+
+Teile den Text für einen zweiten Durchlauf in drei Quellen. Vergleiche die Antwort zum Pflichtenheft allein mit jener zu allen Unterlagen.
+
+[Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
+
+## Hinweise für die anderen Plattformen und weitere Informationen
 
 Prüfe vor dem Einsatz in ChatGPT, Microsoft Copilot oder Claude, welche Dateien und Werkzeuge dein Konto tatsächlich nutzen kann.
 

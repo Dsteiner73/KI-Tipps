@@ -22,7 +22,23 @@ Mögliche Fragen betreffen den Zugang ohne eigenes Gerät, die Zuständigkeit f�
 
 Die Antworten sind Hypothesen. Prüfe sie mit Betroffenen. Eine simulierte Stellungnahme ist kein Befragungsergebnis.
 
-## Einsatz und weiterführende Informationen
+## Variante für Google NotebookLM
+
+Füge den folgenden Text als eigene Quelle «Schalterkonzept» in ein leeres Notebook ein.
+
+> Ab August werden Gesuche ausschliesslich online eingereicht. Der Schalter schliesst Ende Juli. Für die Umstellung stehen CHF 15’000 bereit.
+
+**Frage im Chat**
+
+```text
+Welche Fragen zu Zugang, Unterstützung und laufenden Kosten lässt das Konzept offen? Ordne jeder Frage die auslösende Textstelle zu.
+```
+
+Prüfe, ob mögliche Bedenken fälschlich als Aussagen der Bevölkerung erscheinen.
+
+[Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
+
+## Hinweise für die anderen Plattformen und weitere Informationen
 
 Für ChatGPT, Microsoft Copilot und Claude kannst du den Text direkt kopieren. Vergleiche die Antworten anhand des Kontrollbeispiels.
 

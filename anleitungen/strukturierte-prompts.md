@@ -30,7 +30,23 @@ Beide Varianten sollten nur Dienstag als Termin nennen. Vergleiche die Aussagen 
 
 Tags sind Gliederungshilfen. Sie bieten keine technische Abschottung gegenüber Anweisungen aus fremden Dokumenten.
 
-## Einsatz und weiterführende Informationen
+## Variante für Google NotebookLM
+
+Füge den folgenden Text als eigene Quelle «Kursplanung» in ein leeres Notebook ein.
+
+> Dienstag ist bestätigt. Donnerstag ist eine Reserve.
+
+**Frage im Chat**
+
+```text
+Welcher Termin ist bestätigt? Nenne die Textstelle.
+```
+
+Teste anschliessend beide Formate aus der Übung mit derselben ausgewählten Quelle. Lass den Materialblock jeweils weg und vergleiche, ob Donnerstag korrekt ausgeschlossen bleibt.
+
+[Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
+
+## Hinweise für die anderen Plattformen und weitere Informationen
 
 Verwende in ChatGPT, Microsoft Copilot und Claude je einen neuen Chat mit denselben Falldaten. Prüfe die Ergebnisse am Original.
 

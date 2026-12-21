@@ -23,7 +23,23 @@ Prüfe die Behauptung ausschliesslich anhand des Auszugs. Vergleiche Bezugsgrupp
 
 Die allgemeine Behauptung ist nicht belegt. Daraus folgt auch keine Widerlegung für alle Gemeinden. Für eine breitere Prüfung nutze den CRAP-Faktencheck.
 
-## Einsatz und weiterführende Informationen
+## Variante für Google NotebookLM
+
+Füge den folgenden Text als eigene Quelle «Projektbericht Seite 4» in ein leeres Notebook ein.
+
+> Von 25 freiwillig teilnehmenden Mitarbeitenden einer Gemeinde erwarten 20 eine Zeitersparnis.
+
+**Frage im Chat**
+
+```text
+Belegt der Bericht, dass 80 Prozent aller Gemeinden mit KI Zeit sparen? Zitiere die Wörter zur Stichprobe und zur gemessenen Grösse.
+```
+
+Lass die Behauptung im Chat. Würdest du sie als gleichwertige Quelle hinzufügen, müsstest du sie ausdrücklich vom Bericht abgrenzen.
+
+[Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
+
+## Hinweise für die anderen Plattformen und weitere Informationen
 
 Verwende in ChatGPT, Microsoft Copilot und Claude je einen neuen Chat mit denselben Falldaten. Prüfe die Ergebnisse am Original.
 

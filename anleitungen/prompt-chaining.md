@@ -34,7 +34,23 @@ Zwei Zusagen fehlen. Die Anfrage bittet um verbindliche Anmeldung und enthält k
 
 Wird im ersten Schritt falsch gezählt, können alle Folgeschritte plausibel klingen. Prüfe die Zahl direkt an der Liste.
 
-## Einsatz und weiterführende Informationen
+## Variante für Google NotebookLM
+
+Füge den folgenden Text als eigene Quelle «Anmeldestand» in ein leeres Notebook ein.
+
+> Mindestzahl 12 verbindliche Zusagen. Bisher 10 Zusagen und 4 Interessierte ohne Zusage.
+
+**Frage im Chat**
+
+```text
+Welche Gruppe zählt für die Durchführung? Belege die Regel und gib beide Gruppengrössen an.
+```
+
+Prüfe die Antwort. Frage erst danach nach der Differenz zur Mindestzahl. Halte eine spätere Entscheidung der Kursleitung als eigene datierte Quelle fest.
+
+[Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
+
+## Hinweise für die anderen Plattformen und weitere Informationen
 
 Für ChatGPT, Microsoft Copilot und Claude kannst du den Text direkt kopieren. Vergleiche die Antworten anhand des Kontrollbeispiels.
 
