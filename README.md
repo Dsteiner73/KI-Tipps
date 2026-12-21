@@ -4,13 +4,14 @@ Wiederverwendbare Arbeitsanweisungen für den praktischen Einsatz von KI. Die Sa
 
 ## Inhalt
 
-| Skill | Zweck | Einstieg |
+| Arbeitsmittel | Zweck | Einstieg |
 | --- | --- | --- |
+| Microsoft Copilot | Rollenunabhängige Einstellungen für Schreibstil, Faktenprüfung und Textqualität | [Vorlage kopieren](vorlagen/copilot-texte.md) |
 | RedTeam-Dokumentenprüfer | Dokumente kritisch auf Zweck, Qualität, Konsistenz, Belege und Umsetzbarkeit prüfen | [Arbeitsanweisung](skills/redteam-dokumentenpruefer/SKILL.md) |
 
 Der RedTeam-Dokumentenprüfer unterstützt unter anderem Angebote, Berichte, Konzepte, Strategien, Lehrmaterialien und Präsentationen. Er bestimmt zuerst Dokumenttyp, Zielgruppe und Zweck und richtet die Prüfung danach aus.
 
-## So nutzt du die Sammlung
+## So nutzt du den RedTeam-Dokumentenprüfer
 
 1. Öffne die verlinkte `SKILL.md` und lies die Arbeitsanweisung.
 2. Stelle sie in deiner KI-Umgebung zusammen mit dem zu prüfenden Dokument bereit. Ob Skills direkt installiert oder aufgerufen werden können, hängt von der jeweiligen Umgebung ab.
@@ -65,4 +66,4 @@ Auf **[dominikai.social](https://dominikai.social)** publiziere ich persönliche
 
 Persönliche Arbeitsmaterialien von Dominik Steiner. Die Inhalte stellen keine offiziellen Positionen von Arbeitgebern, Behörden oder Organisationen dar.
 
-Stand der Übersicht: 31. Oktober 2026.
+Stand der Übersicht: 21. Dezember 2026.
