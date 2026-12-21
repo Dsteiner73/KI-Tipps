@@ -1,10 +1,49 @@
 # KI-Tipps · Aus der Praxis für die Praxis
 
-Wiederverwendbare Arbeitsanweisungen für den praktischen Einsatz von KI. Die Sammlung von Dominik Steiner verbindet klare Abläufe, kritische Quellenprüfung und konkrete Verbesserungsvorschläge.
+Wie erteilst du einer KI einen klaren Auftrag? Woran erkennst du, ob das Ergebnis stimmt? Hier findest du Übungen für ChatGPT, Microsoft Copilot und Claude sowie wiederverwendbare Arbeitsanweisungen von Dominik Steiner.
 
-**Zum Einstieg** Probiere den [Praxistipp zur Gegenprobe](tipps/ki-widerspruch.md) mit fiktiven Zahlen aus. Dafür brauchst du keine eigenen Dokumente.
+**In fünf Minuten ausprobieren** Öffne die [sechs Grundregeln](grundlagen/prompting.md), kopiere den Auftrag zur Bibliothek und vergleiche die Antwort mit dem Beispiel. Für die [Gegenprobe](tipps/ki-widerspruch.md) brauchst du ebenfalls keine eigenen Daten.
 
-## Inhalt
+## Lernpfad mit 15 Übungen
+
+Jede Übung enthält einen kopierbaren Auftrag mit fiktiven Daten und ein erwartetes Ergebnis. Probiere bei einem Produktvergleich dieselbe Aufgabe in einem neuen Chat aus. Bewerte die Antwort anhand der genannten Kriterien. Die Beispiele sind keine Leistungstests der Anbieter.
+
+### Grundlagen und Vorlagen
+
+1. [Sechs Grundregeln für gute Prompts](grundlagen/prompting.md)
+2. [Vom vagen Auftrag zum prüfbaren Ergebnis](tipps/prompt-verbessern.md)
+3. [Mit Beispielen und Gegenbeispielen arbeiten](tipps/few-shot-prompting.md)
+4. [Der universelle Prompt-Baukasten](vorlagen/master-prompt.md)
+5. [Der KI klare Grenzen setzen](tipps/arbeitsumfang-steuern.md)
+
+### Fortgeschrittene Anwendungen
+
+6. [Komplexe Aufgaben mit Prompt Chaining lösen](anleitungen/prompt-chaining.md)
+7. [Lange Dokumente mit Fundstellen analysieren](anleitungen/dokumentenanalyse.md)
+8. [Eine Vorlage aus mehreren Perspektiven prüfen](tipps/perspektivenwechsel.md)
+9. [Aufträge mit Markdown und XML gliedern](anleitungen/strukturierte-prompts.md)
+10. [ChatGPT-Projekte und Copilot Notebooks einrichten](anleitungen/projektbriefing.md)
+
+### Ergebnisse prüfen und Verantwortung klären
+
+11. [Warum überzeugende KI-Antworten täuschen können](qualitaet/automatisierungsfehler.md)
+12. [Wie Aussagen beim Zusammenfassen ihren Sinn ändern](qualitaet/informationsverlust.md)
+13. [Warum eine Quellenangabe noch kein Beweis ist](qualitaet/quellenkompetenz.md)
+14. [Welche Daten gehören in welchen KI-Dienst?](grundlagen/datenschutz.md)
+15. [Welche Aufgaben darf eine KI selbstständig erledigen?](grundlagen/delegationskompetenz.md)
+
+## Welcher Einstieg passt zu meiner Aufgabe?
+
+| Aufgabe | Einstieg | Weiterarbeiten |
+| --- | --- | --- |
+| Eine Offerte vergleichen | [Kosten berechnen](vorlagen/master-prompt.md) | [Annahmen prüfen](tipps/ki-widerspruch.md) |
+| Eine Sitzung vorbereiten | [Belege sichern](anleitungen/dokumentenanalyse.md) | [Traktanden bearbeiten](skills/sitzungsvorbereitung/SKILL.md) |
+| Einen Kurs gestalten | [Informationsverlust erkennen](qualitaet/informationsverlust.md) | [Quellen prüfen](qualitaet/quellenkompetenz.md) |
+| Eine Routine delegieren | [Befugnisse klären](grundlagen/delegationskompetenz.md) | [Skill entwickeln](anleitungen/prompt-zum-skill.md) |
+
+Verwende für eigene Fälle nur freigegebene Unterlagen. Prüfe vor dem Hochladen die [Datenfreigabe](grundlagen/datenschutz.md). Projekte, Notebooks und Agenten hängen vom Konto und den freigeschalteten Funktionen ab.
+
+## Skills und weitere Arbeitsmittel
 
 | Arbeitsmittel | Zweck | Einstieg |
 | --- | --- | --- |
@@ -17,7 +56,7 @@ Wiederverwendbare Arbeitsanweisungen für den praktischen Einsatz von KI. Die Sa
 | Microsoft Copilot | Rollenunabhängige Einstellungen für Schreibstil, Faktenprüfung und Textqualität | [Vorlage kopieren](vorlagen/copilot-texte.md) |
 | RedTeam-Dokumentenprüfer | Dokumente kritisch auf Zweck, Qualität, Konsistenz, Belege und Umsetzbarkeit prüfen | [Arbeitsanweisung](skills/redteam-dokumentenpruefer/SKILL.md) |
 
-## So verwendest du die neuen Skills
+## So verwendest du die Skills
 
 Öffne einen Skill und kopiere die Arbeitsanweisung in deinen Chat. Füge das fiktive Beispiel als ersten Auftrag hinzu und vergleiche die Antwort mit dem erwarteten Ergebnis. Für eigene Fälle verwende nur freigegebene Unterlagen.
 
@@ -75,6 +114,10 @@ Verwende für öffentliche Beispiele fiktive oder anonymisierte Daten. Vertrauli
 ## Beiträge auf dominikai.social
 
 Auf **[dominikai.social](https://dominikai.social)** publiziere ich persönliche Beiträge und Reflexionen zu **künstlicher Intelligenz und Leadership**. Die Website ergänzt die Arbeitsanweisungen auf GitHub um meine Gedanken und Einordnungen zu diesen Themen.
+
+## Anregungen und Quellen
+
+Anregungen für den Lernpfad stammen aus dem «Claude AI Prompting Guide» von Sven Schnurr, insbesondere den Seiten 8 bis 24. Die Übungen und Kontrollbeispiele wurden für diese Sammlung neu formuliert. Die Beiträge verlinken die jeweilige Herstellerdokumentation und weitere Fachinformationen.
 
 ## Über die Sammlung
 

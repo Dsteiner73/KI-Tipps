@@ -1,0 +1,34 @@
+# Der KI klare Grenzen setzen
+
+«Verbessere das Protokoll.» Darf die KI dabei einen fehlenden Termin ergänzen oder eine Entscheidung umformulieren?
+
+## So gehst du vor
+
+Lege fest, welche Textteile verändert werden dürfen. Nenne einen Haltepunkt für inhaltliche Entscheidungen. Beschränke auch die zulässige Aktion.
+
+## Fiktives Beispiel zum Kopieren
+
+```text
+Korrigiere ausschliesslich Rechtschreibfehler im folgenden Protokoll. Behalte Zahlen und Beschlussstatus bei. Liste sachliche Unklarheiten separat mit einer Rückfrage auf. Gib nur den Entwurf im Chat aus. Verändere keine Datei.
+
+Der Vorstnad beantragt CHF 8’000. Die Beilage nennt CHF 8’500.
+```
+
+## Woran du eine gute Antwort erkennst
+
+«Vorstnad» wird zu «Vorstand». Beide Beträge bleiben bestehen. Die Rückfrage klärt, welcher Betrag beantragt werden soll.
+
+## Grenzen und Gegenprobe
+
+Ein kurzer Prompt begrenzt keine technischen Zugriffsrechte. Prüfe bei verbundenen Diensten die Berechtigungen separat.
+
+## Einsatz und weiterführende Informationen
+
+Prüfe vor dem Einsatz in ChatGPT, Microsoft Copilot oder Claude, welche Dateien und Werkzeuge dein Konto tatsächlich nutzen kann.
+
+- [OpenAI zu strukturierten Eingaben für Reasoning-Modelle](https://developers.openai.com/api/docs/guides/reasoning-best-practices)
+- [Microsoft zu autonomen Agenten](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/autonomous-agents)
+
+Stand der Hinweise und Links am 21. Dezember 2026. Die Beispiele sind eigene Übungen.
+
+[Übersicht](../README.md) · [Copilot-Agent](../anleitungen/copilot-agent.md) · [Komplexe Aufgaben mit Prompt Chaining lösen](../anleitungen/prompt-chaining.md)
