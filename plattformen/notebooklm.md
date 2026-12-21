@@ -81,6 +81,8 @@ Höre die Aufnahme vollständig an. Prüfe insbesondere das Datum, die Zahl der 
 
 Verwende für eine Klasse ein separates Notebook mit freigegebenen Kursunterlagen. Halte individuelle Bewertungen und Musterlösungen getrennt. Kontrolliere in der Freigabe, wer die Quellen sehen oder bearbeiten kann. Teste den Zugriff mit einer berechtigten Person aus der Zielgruppe. Falls nur eine Zusammenfassung benötigt wird, teile den geprüften Auszug.
 
+Für einen direkten Vergleich mit Google Gemini verwende A bis C und die fehlerhafte Meldung aus Schritt 8 im [Gemini-Leitfaden](gemini.md).
+
 ## Welche Übung passt zu meiner Aufgabe?
 
 | Aufgabe | Weiterführende Übung |

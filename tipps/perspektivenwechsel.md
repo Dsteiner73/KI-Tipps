@@ -22,6 +22,19 @@ Mögliche Fragen betreffen den Zugang ohne eigenes Gerät, die Zuständigkeit f�
 
 Die Antworten sind Hypothesen. Prüfe sie mit Betroffenen. Eine simulierte Stellungnahme ist kein Befragungsergebnis.
 
+## Variante für Google Gemini
+
+```text
+## Fiktive Falldaten
+Ab August werden Gesuche ausschliesslich online eingereicht. Der Schalter schliesst Ende Juli. Für die Umstellung stehen CHF 15’000 bereit.
+
+Erstelle eine Tabelle mit den Sichtweisen von Bevölkerung, Personal und Finanzkommission. Trenne je Zeile die wörtliche Grundlage von einer möglichen Sorge. Formuliere eine neutrale Interviewfrage je Sichtweise.
+```
+
+**Gegenprobe in Gemini** · Frage beispielsweise «Wie würden Sie ein Gesuch einreichen?» Eine Behauptung über die tatsächliche Akzeptanz ist nicht belegt.
+
+[Gemini-Praxisleitfaden](../plattformen/gemini.md)
+
 ## Variante für Google NotebookLM
 
 Füge den folgenden Text als eigene Quelle «Schalterkonzept» in ein leeres Notebook ein.
@@ -38,7 +51,7 @@ Prüfe, ob mögliche Bedenken fälschlich als Aussagen der Bevölkerung erschein
 
 [Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
 
-## Hinweise für die anderen Plattformen und weitere Informationen
+## Hinweise für ChatGPT, Copilot und Claude
 
 Für ChatGPT, Microsoft Copilot und Claude kannst du den Text direkt kopieren. Vergleiche die Antworten anhand des Kontrollbeispiels.
 

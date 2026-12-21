@@ -23,6 +23,19 @@ Prüfe die Behauptung ausschliesslich anhand des Auszugs. Vergleiche Bezugsgrupp
 
 Die allgemeine Behauptung ist nicht belegt. Daraus folgt auch keine Widerlegung für alle Gemeinden. Für eine breitere Prüfung nutze den CRAP-Faktencheck.
 
+## Variante für Google Gemini
+
+```text
+## Fiktive Falldaten
+Von 25 freiwillig teilnehmenden Mitarbeitenden einer Gemeinde erwarten 20 eine Zeitersparnis.
+
+Prüfe nur anhand des Auszugs die Aussage «80 Prozent aller Gemeinden sparen mit KI Zeit». Formuliere eine belegte Alternative und benenne die Daten, die für eine Verallgemeinerung fehlen.
+```
+
+**Gegenprobe in Gemini** · Lass Gemini die Aussage zuerst ohne Webrecherche prüfen. Eine externe Studie kann den Inhalt dieses Auszugs nicht ändern.
+
+[Gemini-Praxisleitfaden](../plattformen/gemini.md)
+
 ## Variante für Google NotebookLM
 
 Füge den folgenden Text als eigene Quelle «Projektbericht Seite 4» in ein leeres Notebook ein.
@@ -39,7 +52,7 @@ Lass die Behauptung im Chat. Würdest du sie als gleichwertige Quelle hinzufüge
 
 [Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
 
-## Hinweise für die anderen Plattformen und weitere Informationen
+## Hinweise für ChatGPT, Copilot und Claude
 
 Verwende in ChatGPT, Microsoft Copilot und Claude je einen neuen Chat mit denselben Falldaten. Prüfe die Ergebnisse am Original.
 

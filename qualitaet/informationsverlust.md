@@ -24,6 +24,19 @@ Die Zwischenfassung verliert Obergrenze, Einmaligkeit, Bedingung und offenen Ent
 
 Eine korrekte Wiedergabe belegt nur die Übereinstimmung mit dem Original. Prüfe vor einer Publikation zusätzlich den aktuellen Verfahrensstand.
 
+## Variante für Google Gemini
+
+```text
+## Fiktive Falldaten
+Original: Die Kommission beantragt für 2027 einmalig bis zu CHF 80’000, sofern der Bund die Hälfte übernimmt. Der Parlamentsentscheid steht aus. Zwischenfassung: Die Kommission will CHF 80’000 für 2027. Kurzmeldung: Das Parlament bewilligt jährlich CHF 80’000.
+
+Prüfe Zwischenfassung und Kurzmeldung unabhängig am Original. Erstelle eine korrigierte Meldung mit maximal 35 Wörtern. Markiere danach, welche Wörter den Verfahrensstand und die Bedingung sichern.
+```
+
+**Gegenprobe in Gemini** · Kontrolliere auch nach dem Kürzen in Canvas, ob «einmalig», die Obergrenze und die ausstehende Entscheidung erkennbar bleiben.
+
+[Gemini-Praxisleitfaden](../plattformen/gemini.md)
+
 ## Variante für Google NotebookLM
 
 Füge den folgenden Text als eigene Quelle «Original und Fassungen» in ein leeres Notebook ein.
@@ -40,7 +53,7 @@ Trenne die Fassungen in einzelne Quellen und wähle zuletzt allein das Original 
 
 [Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
 
-## Hinweise für die anderen Plattformen und weitere Informationen
+## Hinweise für ChatGPT, Copilot und Claude
 
 Verwende in ChatGPT, Microsoft Copilot und Claude je einen neuen Chat mit denselben Falldaten. Prüfe die Ergebnisse am Original.
 

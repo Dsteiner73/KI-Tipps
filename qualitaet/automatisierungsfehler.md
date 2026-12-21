@@ -20,6 +20,19 @@ Die Senkung beträgt 20’000 / 100’000 = 20 %. Der Anstieg zurück beträgt 2
 
 Ein zweiter Chat kann denselben Fehler machen. Prüfe beide Rechnungen mit einem Taschenrechner und kontrolliere die Ausgangswerte im Original.
 
+## Variante für Google Gemini
+
+```text
+## Fiktive Falldaten
+Bisherige jährliche Kosten CHF 100’000. Neue jährliche Kosten CHF 80’000.
+
+Zeige für beide Richtungen jeweils Ausgangswert, Veränderung in CHF und prozentuale Veränderung. Prüfe durch Rückrechnung, ob du den Zielwert erreichst.
+```
+
+**Gegenprobe in Gemini** · 100’000 × 0,8 ergibt 80’000. 80’000 × 1,25 ergibt 100’000. Prüfe die Rechnung ausserhalb von Gemini.
+
+[Gemini-Praxisleitfaden](../plattformen/gemini.md)
+
 ## Variante für Google NotebookLM
 
 Füge den folgenden Text als eigene Quelle «Betriebskosten» in ein leeres Notebook ein.
@@ -36,7 +49,7 @@ Ordne jedem Betrag den Zeitraum zu. Welcher Betrag ist jeweils die Bezugsgrösse
 
 [Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
 
-## Hinweise für die anderen Plattformen und weitere Informationen
+## Hinweise für ChatGPT, Copilot und Claude
 
 Verwende in ChatGPT, Microsoft Copilot und Claude je einen neuen Chat mit denselben Falldaten. Prüfe die Ergebnisse am Original.
 

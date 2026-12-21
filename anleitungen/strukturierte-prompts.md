@@ -30,6 +30,22 @@ Beide Varianten sollten nur Dienstag als Termin nennen. Vergleiche die Aussagen 
 
 Tags sind Gliederungshilfen. Sie bieten keine technische Abschottung gegenüber Anweisungen aus fremden Dokumenten.
 
+## Variante für Google Gemini
+
+```text
+## Fiktive Falldaten
+Dienstag ist bestätigt. Donnerstag ist eine Reserve.
+
+## Auftrag
+Erstelle eine Terminmeldung mit höchstens 25 Wörtern. Nenne nur bestätigte Termine.
+## Prüfung
+Gib darunter separat an, welchen Eintrag du weshalb ausgeschlossen hast.
+```
+
+**Gegenprobe in Gemini** · Wiederhole den Auftrag in einem neuen Gemini-Chat mit XML-Tags um die Abschnitte. Nur in der Prüfung darf Donnerstag vorkommen.
+
+[Gemini-Praxisleitfaden](../plattformen/gemini.md)
+
 ## Variante für Google NotebookLM
 
 Füge den folgenden Text als eigene Quelle «Kursplanung» in ein leeres Notebook ein.
@@ -46,7 +62,7 @@ Teste anschliessend beide Formate aus der Übung mit derselben ausgewählten Que
 
 [Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
 
-## Hinweise für die anderen Plattformen und weitere Informationen
+## Hinweise für ChatGPT, Copilot und Claude
 
 Verwende in ChatGPT, Microsoft Copilot und Claude je einen neuen Chat mit denselben Falldaten. Prüfe die Ergebnisse am Original.
 

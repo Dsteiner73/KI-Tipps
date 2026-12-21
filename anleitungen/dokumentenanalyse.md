@@ -26,6 +26,19 @@ Samstag gehört zum verlangten Support. Das Preisblatt sieht dafür eine separat
 
 Teste bei langen Dateien zusätzlich eine bekannte Passage am Ende und eine Tabellenzeile. Eine gefundene Stichprobe belegt keine vollständige Erfassung.
 
+## Variante für Google Gemini
+
+```text
+## Fiktive Falldaten
+Pflichtenheft V2 § 4 verlangt Support Montag bis Samstag. Preisblatt V2 Ziffer 3 umfasst Montag bis Freitag im Grundpreis und Samstag nach Aufwand. Vertragsentwurf § 8 verweist auf Beilage C.
+
+Vergleiche Leistungsumfang und Grundpreis. Ordne jede Aussage einem Dokument und einer Ziffer zu. Liste fehlende Beilagen separat. Verwende keine Webquellen.
+```
+
+**Gegenprobe in Gemini** · Teste die Angaben zusätzlich als getrennte Dateianhänge, falls verfügbar. Beilage C darf auch dann keinen erfundenen Inhalt erhalten.
+
+[Gemini-Praxisleitfaden](../plattformen/gemini.md)
+
 ## Variante für Google NotebookLM
 
 Füge den folgenden Text als eigene Quelle «Pflichtenheft und Preisblatt» in ein leeres Notebook ein.
@@ -42,7 +55,7 @@ Teile den Text für einen zweiten Durchlauf in drei Quellen. Vergleiche die Antw
 
 [Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
 
-## Hinweise für die anderen Plattformen und weitere Informationen
+## Hinweise für ChatGPT, Copilot und Claude
 
 Prüfe vor dem Einsatz in ChatGPT, Microsoft Copilot oder Claude, welche Dateien und Werkzeuge dein Konto tatsächlich nutzen kann.
 

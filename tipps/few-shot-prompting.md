@@ -32,6 +32,19 @@ Neuer Fall: Vertrag geprüft, Unterschrift ausstehend. Formuliere nur die neue M
 
 Beispiele steuern die aktuelle Aufgabe. Sie belegen keine dauerhafte Änderung des Modells. Verwende erfundene Beispiele, wenn echte Texte vertraulich sind.
 
+## Variante für Google Gemini
+
+```text
+## Fiktive Falldaten
+Muster A: Die Offerte fehlt. Mia fragt am Montag nach. Muster B: Der Test ist abgeschlossen. Die Abnahme steht aus. Neuer Fall: Vertrag geprüft, Unterschrift ausstehend.
+
+Erstelle für den neuen Fall eine Statusmeldung im Satzmuster der Beispiele. Schreibe darunter, welche Angaben du nur in den Mustern gefunden und deshalb weggelassen hast.
+```
+
+**Gegenprobe in Gemini** · Im Meldungstext dürfen weder Mia noch Montag auftauchen. Prüfe die Meldung getrennt von der Erläuterung.
+
+[Gemini-Praxisleitfaden](../plattformen/gemini.md)
+
 ## Variante für Google NotebookLM
 
 Füge den folgenden Text als eigene Quelle «Statusmeldung» in ein leeres Notebook ein.
@@ -48,7 +61,7 @@ Prüfe, ob die Antwort irrtümlich Personen aus dem Muster nennt. Falls die Umfo
 
 [Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
 
-## Hinweise für die anderen Plattformen und weitere Informationen
+## Hinweise für ChatGPT, Copilot und Claude
 
 Für ChatGPT, Microsoft Copilot und Claude kannst du den Text direkt kopieren. Vergleiche die Antworten anhand des Kontrollbeispiels.
 

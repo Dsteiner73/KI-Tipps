@@ -24,6 +24,19 @@ Lege zwei fiktive Referenzen an. «Kursplan V1, Entwurf, 4. Mai» und «Kursplan
 
 Wiederhole den Test nach Änderungen. Ein gespeichertes Briefing garantiert weder die richtige Dateiauswahl noch aktualisierte Dokumente.
 
+## Variante für Google Gemini
+
+```text
+## Fiktive Falldaten
+Kursplan V1, Entwurf, 4. Mai. Kursplan V2, freigegeben, 6. Mai.
+
+Nutze die folgende Regel für Kursauskünfte. Nenne nur freigegebene Termine mit Version. Fehlt eine Freigabe, beschreibe den offenen Punkt. Welchen Termin darf ich kommunizieren?
+```
+
+**Gegenprobe in Gemini** · Teste die Regel als Gem-Anweisung ohne Falldaten. Gib danach nur V1 ein. Der Gem darf weder den 4. Mai bestätigen noch den 6. Mai aus dem vorherigen Fall übernehmen.
+
+[Gemini-Praxisleitfaden](../plattformen/gemini.md)
+
 ## Variante für Google NotebookLM
 
 Füge den folgenden Text als eigene Quelle «Kursplan» in ein leeres Notebook ein.
@@ -40,7 +53,7 @@ Lege zusätzlich zwei getrennte Quellen mit je einer Version an. Wähle nur V1 a
 
 [Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
 
-## Hinweise für die anderen Plattformen und weitere Informationen
+## Hinweise für ChatGPT, Copilot und Claude
 
 Prüfe vor dem Einsatz in ChatGPT, Microsoft Copilot oder Claude, welche Dateien und Werkzeuge dein Konto tatsächlich nutzen kann.
 

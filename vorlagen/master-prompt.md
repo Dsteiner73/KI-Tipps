@@ -37,6 +37,19 @@ A kostet 12’000 + 5 × 4’000 = CHF 32’000. B kostet 20’000 + 5 × 2’00
 
 Bereits zusätzliche Migrationskosten von mehr als CHF 2’000 bei B gegenüber A würden die Rangfolge umkehren.
 
+## Variante für Google Gemini
+
+```text
+## Fiktive Falldaten
+A kostet einmalig CHF 12’000 und jährlich CHF 4’000. B kostet einmalig CHF 20’000 und jährlich CHF 2’000. Alle Preise ohne MWST.
+
+Vergleiche die Kosten für vier und fünf volle Betriebsjahre ohne Abzinsung. Zeige die Formeln. Welche zusätzliche einmalige Kostendifferenz zulasten von B würde den Vorteil nach fünf Jahren genau aufheben?
+```
+
+**Gegenprobe in Gemini** · Nach vier Jahren besteht Gleichstand. Nach fünf Jahren reichen CHF 2’000 für den Ausgleich. Prüfe, ob Gemini die Differenz als hypothetisch ausweist.
+
+[Gemini-Praxisleitfaden](../plattformen/gemini.md)
+
 ## Variante für Google NotebookLM
 
 Füge den folgenden Text als eigene Quelle «Offerten» in ein leeres Notebook ein.
@@ -53,7 +66,7 @@ Kontrolliere zuerst die vier Ausgangswerte und rechne anschliessend selbst nach.
 
 [Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
 
-## Hinweise für die anderen Plattformen und weitere Informationen
+## Hinweise für ChatGPT, Copilot und Claude
 
 Für ChatGPT, Microsoft Copilot und Claude kannst du den Text direkt kopieren. Vergleiche die Antworten anhand des Kontrollbeispiels.
 

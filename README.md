@@ -1,8 +1,14 @@
 # KI-Tipps · Aus der Praxis für die Praxis
 
-Wie erteilst du einer KI einen klaren Auftrag? Woran erkennst du, ob das Ergebnis stimmt? Hier findest du Übungen für ChatGPT, Microsoft Copilot, Claude und Google NotebookLM sowie wiederverwendbare Arbeitsanweisungen von Dominik Steiner.
+Wie erteilst du einer KI einen klaren Auftrag? Woran erkennst du, ob das Ergebnis stimmt? Hier findest du Übungen für ChatGPT, Microsoft Copilot, Claude, Google Gemini und Google NotebookLM sowie wiederverwendbare Arbeitsanweisungen von Dominik Steiner.
 
 **In fünf Minuten ausprobieren** Öffne die [sechs Grundregeln](grundlagen/prompting.md), kopiere den Auftrag zur Bibliothek und vergleiche die Antwort mit dem Beispiel. Für die [Gegenprobe](tipps/ki-widerspruch.md) brauchst du ebenfalls keine eigenen Daten.
+
+## [Google Gemini · Acht Empfehlungen für die Praxis](plattformen/gemini.md)
+
+Prüfe den Stand eines Kurses, bevor du eine Bestätigung verschickst. Der Leitfaden zeigt, wie du Dateianhänge vergleichst, in Canvas einen Entwurf überarbeitest und Prüfregeln als Gem speicherst. Eine separate Übung behandelt Deep Research.
+
+Alle 15 Übungen enthalten einen eigenständigen Gemini-Prompt mit fiktiven Falldaten und einer Gegenprobe. Für einen direkten Vergleich mit NotebookLM nutze die Quellen A bis C aus den beiden Leitfäden und das Bewertungsraster in Schritt 8 des Gemini-Leitfadens.
 
 ## [Google NotebookLM · Acht Empfehlungen für die Praxis](plattformen/notebooklm.md)
 

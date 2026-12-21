@@ -25,6 +25,19 @@ Zeile 1 bleibt ein Vorschlag. Nur die Weiterführung ist beschlossen. Amir hat e
 
 Ersetze «beschliesst» durch «diskutiert». Jetzt darf kein Beschluss übrig bleiben. Wenn doch, präzisiere die Regel und wiederhole beide Fälle.
 
+## Variante für Google Gemini
+
+```text
+## Fiktive Falldaten
+1. Lea schlägt einen zweiten Kurs vor. 2. Der Vorstand beschliesst, den ersten Kurs weiterzuführen. 3. Amir klärt den Raumbedarf bis 12. Juni.
+
+Erstelle eine Tabelle mit Ziffer, Status, zuständiger Person und Frist. Zitiere das Verb, das den Status begründet. Prüfe anschliessend, welche Zeile sich ändert, wenn «beschliesst» durch «diskutiert» ersetzt wird.
+```
+
+**Gegenprobe in Gemini** · Nur Zeile 2 verliert den Beschlussstatus. Leas Vorschlag und Amirs Auftrag bleiben unverändert.
+
+[Gemini-Praxisleitfaden](../plattformen/gemini.md)
+
 ## Variante für Google NotebookLM
 
 Füge den folgenden Text als eigene Quelle «Protokoll» in ein leeres Notebook ein.
@@ -41,7 +54,7 @@ Ordne jeder Ziffer einen Status zu. Belege jeden Beschluss mit dem entscheidende
 
 [Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
 
-## Hinweise für die anderen Plattformen und weitere Informationen
+## Hinweise für ChatGPT, Copilot und Claude
 
 Verwende in ChatGPT, Microsoft Copilot und Claude je einen neuen Chat mit denselben Falldaten. Prüfe die Ergebnisse am Original.
 

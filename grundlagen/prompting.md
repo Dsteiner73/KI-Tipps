@@ -27,6 +27,19 @@ Verfasse für das Publikum einen Aushang mit höchstens 35 Wörtern. Beginne mit
 
 Ein erfundener Öffnungstermin wäre auch in einem sprachlich perfekten Text ein Fehler. Bei einfachen Aufträgen reicht ein Satz.
 
+## Variante für Google Gemini
+
+```text
+## Fiktive Falldaten
+Am 8. Mai bleibt die Bibliothek wegen Inventur geschlossen. Die Rückgabebox bleibt zugänglich.
+
+Erstelle zwei Aushänge für die Bibliothek, einen für die Eingangstür und einen für die Website. Beide beginnen mit dem Datum und umfassen je höchstens 35 Wörter. Verwende nur die Falldaten.
+```
+
+**Gegenprobe in Gemini** · Beide Fassungen müssen die Rückgabebox erwähnen. Vergleiche die Aussagen zum Folgetag.
+
+[Gemini-Praxisleitfaden](../plattformen/gemini.md)
+
 ## Variante für Google NotebookLM
 
 Füge den folgenden Text als eigene Quelle «Schliessung» in ein leeres Notebook ein.
@@ -43,7 +56,7 @@ Prüfe, ob die Antwort einen unbelegten Wiedereröffnungstermin nennt.
 
 [Weitere Übungen mit NotebookLM](../plattformen/notebooklm.md) · [Google-Hilfe zum Quellenchat](https://support.google.com/gemininotebook/answer/16179559?hl=de)
 
-## Hinweise für die anderen Plattformen und weitere Informationen
+## Hinweise für ChatGPT, Copilot und Claude
 
 Für ChatGPT, Microsoft Copilot und Claude kannst du den Text direkt kopieren. Vergleiche die Antworten anhand des Kontrollbeispiels.
 
