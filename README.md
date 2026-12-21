@@ -1,13 +1,27 @@
-# KI-Tipps
+# KI-Tipps · Aus der Praxis für die Praxis
 
 Wiederverwendbare Arbeitsanweisungen für den praktischen Einsatz von KI. Die Sammlung von Dominik Steiner verbindet klare Abläufe, kritische Quellenprüfung und konkrete Verbesserungsvorschläge.
+
+**Zum Einstieg** Probiere den [Praxistipp zur Gegenprobe](tipps/ki-widerspruch.md) mit fiktiven Zahlen aus. Dafür brauchst du keine eigenen Dokumente.
 
 ## Inhalt
 
 | Arbeitsmittel | Zweck | Einstieg |
 | --- | --- | --- |
+| Sitzungsvorbereitung | Entscheide vorbereiten und Pendenzen abgleichen | [Skill](skills/sitzungsvorbereitung/SKILL.md) |
+| Moderationskarten A5 | Druckvorlage mit Sprechtext und Regiehinweisen planen | [Skill](skills/moderationskarten-a5/SKILL.md) |
+| Faktencheck mit CRAP | Einzelaussagen und Quellen beurteilen | [Skill](skills/faktencheck/SKILL.md) |
+| Widerspruch gezielt einfordern | Eine Kostenrechnung mit einer Gegenprobe prüfen | [Praxistipp](tipps/ki-widerspruch.md) |
+| Vom Prompt zum Skill | Pendenzen aus Protokollen ableiten und mit vier Fällen testen | [Anleitung](anleitungen/prompt-zum-skill.md) |
+| Microsoft 365 Copilot Agent | Sitzungsvorbereitung im Agent Builder einrichten | [Anleitung](anleitungen/copilot-agent.md) |
 | Microsoft Copilot | Rollenunabhängige Einstellungen für Schreibstil, Faktenprüfung und Textqualität | [Vorlage kopieren](vorlagen/copilot-texte.md) |
 | RedTeam-Dokumentenprüfer | Dokumente kritisch auf Zweck, Qualität, Konsistenz, Belege und Umsetzbarkeit prüfen | [Arbeitsanweisung](skills/redteam-dokumentenpruefer/SKILL.md) |
+
+## So verwendest du die neuen Skills
+
+Öffne einen Skill und kopiere die Arbeitsanweisung in deinen Chat. Füge das fiktive Beispiel als ersten Auftrag hinzu und vergleiche die Antwort mit dem erwarteten Ergebnis. Für eigene Fälle verwende nur freigegebene Unterlagen.
+
+## RedTeam-Dokumentenprüfer
 
 Der RedTeam-Dokumentenprüfer unterstützt unter anderem Angebote, Berichte, Konzepte, Strategien, Lehrmaterialien und Präsentationen. Er bestimmt zuerst Dokumenttyp, Zielgruppe und Zweck und richtet die Prüfung danach aus.
 
@@ -54,7 +68,7 @@ Die Skills für Chen-Modelle und relationale ER-Diagramme liegen im Repository *
 
 ## Qualität und Weiterentwicklung
 
-Fehler und Verbesserungsvorschläge können als Issue oder Pull Request eingereicht werden. Beschreibe den betroffenen Skill, das erwartete Verhalten und ein anonymisiertes Beispiel. Belege fachliche Änderungen möglichst mit passenden Primärquellen.
+Fehler und Verbesserungsvorschläge können als Issue oder Pull Request eingereicht werden. Beschreibe den betroffenen Beitrag, das erwartete Verhalten und ein anonymisiertes Beispiel. Belege fachliche Änderungen möglichst mit passenden Primärquellen.
 
 Verwende für öffentliche Beispiele fiktive oder anonymisierte Daten. Vertrauliche Dokumente gehören nicht in öffentliche Issues oder Pull Requests.
 
