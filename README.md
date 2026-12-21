@@ -4,6 +4,34 @@ Wie erteilst du einer KI einen klaren Auftrag? Woran erkennst du, ob das Ergebni
 
 **In fünf Minuten ausprobieren** Öffne die [sechs Grundregeln](grundlagen/prompting.md), kopiere den Auftrag zur Bibliothek und vergleiche die Antwort mit dem Beispiel. Für die [Gegenprobe](tipps/ki-widerspruch.md) brauchst du ebenfalls keine eigenen Daten.
 
+## Der KI-Stack mit sechs Fähigkeiten
+
+Herzlichen Dank an **Roger Basler de Roca** für die Idee hinter diesem Lernpfad. Seine [High-Five-Methode](https://rogerbasler.ch/welche-ki-tools-brauchen-kmu-wirklich/) beschreibt fünf Fähigkeiten. Ich ergänze für KI-Tipps **Verify** als sechste Fähigkeit. Die Prüfung begleitet jeden Arbeitsschritt, von der ersten Notiz bis zur Freigabe.
+
+| Fähigkeit | Frage für die Praxis | Einstieg |
+| --- | --- | --- |
+| Create | Wie formuliere ich eine verlässliche Auskunft? | [Werkzeugwahl](create/werkzeugwahl.md) |
+| Research | Welche Quelle belegt die Aussage? | [Perplexity](research/perplexity.md) |
+| Know | Wer darf welche Fassung sehen? | [Unternehmenswissen](know/unternehmenswissen.md) |
+| Automate | Wann darf ein Prozess weiterlaufen? | [Arbeitsformen](automate/arbeitsformen.md) |
+| Capture | Welche Aufgabe wurde tatsächlich vereinbart? | [Sitzungsprotokoll](capture/meeting.md) |
+| Verify | Wie erkenne ich eine falsche Bestätigung? | [Gegenprüfung](verify/gegenpruefung.md) |
+
+## Zehn Praxisleitfäden zum KI-Stack
+
+1. [Den eigenen KI-Stack zusammenstellen](ki-stack/README.md)
+2. [Mit Perplexity recherchieren und Belege prüfen](research/perplexity.md)
+3. [Welches KI-Werkzeug passt zur Aufgabe?](create/werkzeugwahl.md)
+4. [Eine zweite KI als Gegenprüfung einsetzen](verify/gegenpruefung.md)
+5. [Vom Meeting zum strukturierten Wissen](capture/meeting.md)
+6. [Mit Power Automate eine Freigabe einholen](automate/power-automate.md)
+7. [Dieselbe Entscheidungsregel in n8n und Make umsetzen](automate/n8n-make.md)
+8. [Chatbot, Assistent, Agent und Workflow unterscheiden](automate/arbeitsformen.md)
+9. [Unternehmenswissen mit klaren Zugriffsrechten erschliessen](know/unternehmenswissen.md)
+10. [Kosten und Abhängigkeiten eines KI-Stacks beurteilen](ki-stack/kosten.md)
+
+**Übung für Teams und Unterricht** Beginne mit dem [Meeting](capture/meeting.md), prüfe die [Kursmeldung](verify/gegenpruefung.md) und teste die [Freigaberegel](automate/power-automate.md). Die Leitfäden verwenden fiktive Fälle. Die technischen Anleitungen beschreiben Testaufbauten ohne produktiven Versand an Kursteilnehmende.
+
 ## [Google Gemini · Acht Empfehlungen für die Praxis](plattformen/gemini.md)
 
 Prüfe den Stand eines Kurses, bevor du eine Bestätigung verschickst. Der Leitfaden zeigt, wie du Dateianhänge vergleichst, in Canvas einen Entwurf überarbeitest und Prüfregeln als Gem speicherst. Eine separate Übung behandelt Deep Research.
