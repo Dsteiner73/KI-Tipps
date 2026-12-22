@@ -103,15 +103,21 @@ Der Coach sollte nach dem Unterschied zwischen Interesse und verbindlicher Anmel
 | Vom Prompt zum Skill | Pendenzen aus Protokollen ableiten und mit vier Fällen testen | [Anleitung](anleitungen/prompt-zum-skill.md) |
 | Microsoft 365 Copilot Agent | Sitzungsvorbereitung im Agent Builder einrichten | [Anleitung](anleitungen/copilot-agent.md) |
 | Microsoft Copilot | Rollenunabhängige Einstellungen für Schreibstil, Faktenprüfung und Textqualität | [Vorlage kopieren](vorlagen/copilot-texte.md) |
-| RedTeam-Dokumentenprüfer | Dokumente kritisch auf Zweck, Qualität, Konsistenz, Belege und Umsetzbarkeit prüfen | [Arbeitsanweisung](skills/redteam-dokumentenpruefer/SKILL.md) |
+| RedTeam-Dokumentenprüfer v1.2 | Dokumente kritisch auf Zweck, Qualität, Konsistenz, Belege und Umsetzbarkeit prüfen | [Arbeitsanweisung](skills/redteam-dokumentenpruefer/SKILL.md) |
 
 ## So verwendest du die Skills
 
 Öffne einen Skill und kopiere die Arbeitsanweisung in deinen Chat. Füge das fiktive Beispiel als ersten Auftrag hinzu und vergleiche die Antwort mit dem erwarteten Ergebnis. Für eigene Fälle verwende nur freigegebene Unterlagen.
 
-## RedTeam-Dokumentenprüfer
+## RedTeam-Dokumentenprüfer v1.2
 
 Der RedTeam-Dokumentenprüfer unterstützt unter anderem Angebote, Berichte, Konzepte, Strategien, Lehrmaterialien und Präsentationen. Er bestimmt zuerst Dokumenttyp, Zielgruppe und Zweck und richtet die Prüfung danach aus.
+
+**Version 1.2 (22.12.2026):** [Skill-Paket mit 26 Testfällen herunterladen](downloads/redteam-dokumentenpruefer/RedTeam_Dokumentenpruefer_v1.2_Paket.zip). Das äussere ZIP entpacken und nur die darin enthaltene `redteam-dokumentenpruefer-v1-2.skill.zip` in ChatGPT oder Copilot Cowork importieren. Der Skill-Name bleibt `redteam-dokumentenpruefer`.
+
+Die Version 1.2 berücksichtigt 17 funktionale Abnahmetests der Vorgängerversion (15 bestanden, 2 teilweise bestanden) und ergänzt neun Regressionstests. Sie präzisiert insbesondere Freigabereife, CRAP, eindeutige Mengenangaben, Nachweisgrenzen, OCR, Word-Revisionen und den Umgang mit eingebetteten Anweisungen. Statische Paketprüfung und zwei Textsimulationen bestanden; die vollständige Abnahme der Version 1.2 auf den Zielplattformen ist noch offen. Das ZIP dokumentiert den Stand bei Erstellung.
+
+[Änderungsprotokoll](downloads/redteam-dokumentenpruefer/CHANGELOG.md) · [Abnahme v1.1](downloads/redteam-dokumentenpruefer/ABNAHME_v1.1.md) · [Sollresultate](downloads/redteam-dokumentenpruefer/tests/Sollergebnisse.md) · [Mandantentests](downloads/redteam-dokumentenpruefer/tests/Mandantentests.md)
 
 ## So nutzt du den RedTeam-Dokumentenprüfer
 

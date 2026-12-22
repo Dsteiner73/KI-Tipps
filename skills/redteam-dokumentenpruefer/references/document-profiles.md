@@ -20,3 +20,11 @@ Diese Startpunkte sind eigene Arbeitsraster, keine zitierten Normen und keine ab
 | Sonstiges | Zweck, Zielgruppe und belastbare Bewertungskriterien zuerst rekonstruieren | Zuständige Fachinstitutionen; fehlenden etablierten Standard offenlegen |
 
 Bei Angebotsreviews zusätzlich die Angebotsreferenz nutzen. Bei allen anderen Typen keine Zuschlagsrisiken, Wettbewerber oder Angebotsreife erzwingen.
+
+## Kalibrierung an den Verwendungszweck
+
+- Kreativer/persönlicher Text: Reim, Rhythmus, Name und explizite Anlassnennung sind keine Pflichten, ausser ausdrücklich verlangt oder für den Zweck nachweislich erforderlich. Wenn der Zweck erfüllt ist, GO auch bei optionalen Stilhinweisen. CRAP N/A bei fehlenden Tatsachenbehauptungen.
+- Protokoll als interne Auftragserinnerung: zuständige Rolle, Aufgabe, Termin und gegebenenfalls Budget/Rückmeldung genügen im engen Zweck, sofern vollständig belegt. Keine rechtliche Beschlussfähigkeitsprüfung oder künstliche Vollständigkeitsauflagen. «Genehmigtes Protokoll» belegt den dokumentierten Status, nicht automatisch Kompetenz, Budgetdeckung, Echtheit oder tatsächlichen Vollzug. Bei Vollzug hingegen den nachgewiesenen Beschluss und allfällige Bedingungen prüfen.
+- Bericht, Analyse, Evaluation: beobachtete Veränderung von Kausalität trennen; Prozentpunkte und relative Veränderung unterscheiden. Keine inferenzstatistischen Anforderungen an eine rein beschreibende Vollerhebung ohne Verallgemeinerungsanspruch.
+- Tabelle, Budget, Finanzmodell: Entstehungs- und Datenstand, vergleichbare Perioden, Bezugsgrössen, Einheiten und Abgrenzung prüfen. Zwischenstand, Jahresabschluss, Budget und Hochrechnung getrennt halten.
+- Bei sehr einfachen, kurzen oder fehlenden Dokumenten: fünf kurze Chat-Abschnitte mit den entscheidenden Angaben, wenige Findings (auch null), keine umfangreichen schematischen Matrizen. Bei fehlendem Original, OCR oder Dateibearbeitung dieselbe Reihenfolge. Antworte in der Sprache des Prüfauftrags (Deutsch schweizerisch), sofern keine andere gewünscht ist.
