@@ -83,10 +83,19 @@ Jede Übung enthält einen kopierbaren Auftrag mit fiktiven Daten und ein erwart
 
 Verwende für eigene Fälle nur freigegebene Unterlagen. Prüfe vor dem Hochladen die [Datenfreigabe](grundlagen/datenschutz.md). Projekte, Notebooks und Agenten hängen vom Konto und den freigeschalteten Funktionen ab.
 
+## Mit Lerncoach Dominik üben
+
+Öffne den [Lerncoach Dominik](skills/lerncoach-dominik/SKILL.md) und kopiere die Anweisungen ab der Überschrift in einen neuen KI-Chat. Ergänze eine Aufgabe und deinen Unterstützungswunsch. Falls dein Dienst eigene Anweisungen unterstützt, kannst du sie dort hinterlegen. Eine Installation ist für die Textvariante unnötig.
+
+> Ein fiktiver Kurs hat elf Zusagen und zwei Interessierte. Für die Durchführung braucht es zwölf Zusagen. Ich habe alle dreizehn gezählt. Stelle mir eine Gegenfrage, ohne die Lösung zu verraten.
+
+Der Coach sollte nach dem Unterschied zwischen Interesse und verbindlicher Anmeldung fragen. Schreibe «Rückkehr» für eine kurze Reflexion. Übernimm nur geprüfte Inhalte in dein Lernjournal. Verwende für externe Chats ausschliesslich freigegebene Angaben.
+
 ## Skills und weitere Arbeitsmittel
 
 | Arbeitsmittel | Zweck | Einstieg |
 | --- | --- | --- |
+| Lerncoach Dominik | Lernfragen bearbeiten, Hinweise erhalten und Wissen übertragen | [Skill](skills/lerncoach-dominik/SKILL.md) |
 | Sitzungsvorbereitung | Entscheide vorbereiten und Pendenzen abgleichen | [Skill](skills/sitzungsvorbereitung/SKILL.md) |
 | Moderationskarten A5 | Druckvorlage mit Sprechtext und Regiehinweisen planen | [Skill](skills/moderationskarten-a5/SKILL.md) |
 | Faktencheck mit CRAP | Einzelaussagen und Quellen beurteilen | [Skill](skills/faktencheck/SKILL.md) |
@@ -163,4 +172,4 @@ Anregungen für den Lernpfad stammen aus dem «Claude AI Prompting Guide» von S
 
 Persönliche Arbeitsmaterialien von Dominik Steiner. Die Inhalte stellen keine offiziellen Positionen von Arbeitgebern, Behörden oder Organisationen dar.
 
-Stand der Übersicht: 21. Dezember 2026.
+Stand der Übersicht: 22. Dezember 2026.
