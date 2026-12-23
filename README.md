@@ -103,21 +103,25 @@ Der Coach sollte nach dem Unterschied zwischen Interesse und verbindlicher Anmel
 | Vom Prompt zum Skill | Pendenzen aus Protokollen ableiten und mit vier Fällen testen | [Anleitung](anleitungen/prompt-zum-skill.md) |
 | Microsoft 365 Copilot Agent | Sitzungsvorbereitung im Agent Builder einrichten | [Anleitung](anleitungen/copilot-agent.md) |
 | Microsoft Copilot | Rollenunabhängige Einstellungen für Schreibstil, Faktenprüfung und Textqualität | [Vorlage kopieren](vorlagen/copilot-texte.md) |
-| RedTeam-Dokumentenprüfer v1.2 | Dokumente kritisch auf Zweck, Qualität, Konsistenz, Belege und Umsetzbarkeit prüfen | [Arbeitsanweisung](skills/redteam-dokumentenpruefer/SKILL.md) |
+| RedTeam-Dokumentenprüfer v2.1 | Dokumente kritisch auf Zweck, Qualität, Konsistenz, Belege und Umsetzbarkeit prüfen | [Arbeitsanweisung](skills/redteam-dokumentenpruefer/SKILL.md) |
 
 ## So verwendest du die Skills
 
 Öffne einen Skill und kopiere die Arbeitsanweisung in deinen Chat. Füge das fiktive Beispiel als ersten Auftrag hinzu und vergleiche die Antwort mit dem erwarteten Ergebnis. Für eigene Fälle verwende nur freigegebene Unterlagen.
 
-## RedTeam-Dokumentenprüfer v1.2
+## RedTeam-Dokumentenprüfer v2.1
 
 Der RedTeam-Dokumentenprüfer unterstützt unter anderem Angebote, Berichte, Konzepte, Strategien, Lehrmaterialien und Präsentationen. Er bestimmt zuerst Dokumenttyp, Zielgruppe und Zweck und richtet die Prüfung danach aus.
 
-**Version 1.2 (22.12.2026):** [Skill-Paket mit 26 Testfällen herunterladen](downloads/redteam-dokumentenpruefer/RedTeam_Dokumentenpruefer_v1.2_Paket.zip). Das äussere ZIP entpacken und nur die darin enthaltene `redteam-dokumentenpruefer-v1-2.skill.zip` in ChatGPT oder Copilot Cowork importieren. Der Skill-Name bleibt `redteam-dokumentenpruefer`.
+**Version 2.1 (23.12.2026):** [Cowork-Installationspaket mit 44 Regressionstests herunterladen](downloads/redteam-dokumentenpruefer/redteam-dokumentenpruefer-2.1-Cowork.zip). Das ZIP enthält den vollständigen Skill-Ordner `redteam-dokumentenpruefer` mit `SKILL.md`, Referenzen und Python-Prüfroutinen. Importiere das Paket in der unterstützten Skill-Umgebung gemäss deren Importfunktion. Der Skill-Name bleibt unverändert.
 
-Die Version 1.2 berücksichtigt 17 funktionale Abnahmetests der Vorgängerversion (15 bestanden, 2 teilweise bestanden) und ergänzt neun Regressionstests. Sie präzisiert insbesondere Freigabereife, CRAP, eindeutige Mengenangaben, Nachweisgrenzen, OCR, Word-Revisionen und den Umgang mit eingebetteten Anweisungen. Statische Paketprüfung und zwei Textsimulationen bestanden; die vollständige Abnahme der Version 1.2 auf den Zielplattformen ist noch offen. Das ZIP dokumentiert den Stand bei Erstellung.
+Version 2.1 ergänzt die DSG-Prüflogik, getrennte Fallevidenz, vollständige synthetische Testeingaben und die technische Prüfung nativer Word-Revisionen mit Finding-Kommentaren. Die fünf Ausgabeabschnitte bleiben unverändert. Der Validator prüft autorisierte Textänderungen im Dokumentkörper und in Tabellenzellen. Nicht unterstützte oder nicht verifizierbare Änderungen blockieren die Dateifreigabe.
 
-[Änderungsprotokoll](downloads/redteam-dokumentenpruefer/CHANGELOG.md) · [Abnahme v1.1](downloads/redteam-dokumentenpruefer/ABNAHME_v1.1.md) · [Sollresultate](downloads/redteam-dokumentenpruefer/tests/Sollergebnisse.md) · [Mandantentests](downloads/redteam-dokumentenpruefer/tests/Mandantentests.md)
+**Abnahmestand:** 44/44 definierte lokale Regressionen, 17/17 technische Testmethoden und 11/11 statische Prüfungen bestanden. CONDITIONAL GO für kontrollierte Pilotierung. Die native Cowork-Ausführung und interaktive Microsoft-Word-Desktop-Abnahme sind noch offen; keine DSG-Konformitätszertifizierung.
+
+[Änderungsprotokoll](downloads/redteam-dokumentenpruefer/CHANGELOG.md) · [Abnahme v2.1](downloads/redteam-dokumentenpruefer/ABNAHME_v2.1.md) · [Cowork-Testprompt](downloads/redteam-dokumentenpruefer/TESTPROMPT_COWORK_v2.1.md) · [Sollkriterien](skills/redteam-dokumentenpruefer/references/regression-tests.md) · [Testeingaben](skills/redteam-dokumentenpruefer/references/test-inputs.md)
+
+Historischer Stand: [v1.2-Paket](downloads/redteam-dokumentenpruefer/RedTeam_Dokumentenpruefer_v1.2_Paket.zip) · [Abnahme v1.1](downloads/redteam-dokumentenpruefer/ABNAHME_v1.1.md) · [frühere Sollresultate](downloads/redteam-dokumentenpruefer/tests/Sollergebnisse.md) · [frühere Mandantentests](downloads/redteam-dokumentenpruefer/tests/Mandantentests.md)
 
 ## So nutzt du den RedTeam-Dokumentenprüfer
 
@@ -154,6 +158,12 @@ Die Standardausgabe erfolgt ausschliesslich im Chat. Eine Berichtsdatei oder ein
 | [references/crap-test.md](skills/redteam-dokumentenpruefer/references/crap-test.md) | Quellen- und Faktenprüfung |
 | [references/output-dashboard.md](skills/redteam-dokumentenpruefer/references/output-dashboard.md) | Freigabeskala und Ergebnisdarstellung |
 | [references/original-reviewer-prompt.md](skills/redteam-dokumentenpruefer/references/original-reviewer-prompt.md) | Ergänzende Angebotsreferenz; aktuelle Ausgaberegeln stehen in SKILL.md |
+| [references/privacy-review.md](skills/redteam-dokumentenpruefer/references/privacy-review.md) | Datenschutz-Prüflogik |
+| [references/tracked-changes.md](skills/redteam-dokumentenpruefer/references/tracked-changes.md) | Native Revisionen und Finding-Kommentare |
+| [references/redline-validation.md](skills/redteam-dokumentenpruefer/references/redline-validation.md) | Technische Prüfanleitung |
+| [references/regression-tests.md](skills/redteam-dokumentenpruefer/references/regression-tests.md) | 44 Akzeptanzkriterien |
+| [references/test-inputs.md](skills/redteam-dokumentenpruefer/references/test-inputs.md) | Synthetische Testeingaben |
+| [scripts/](skills/redteam-dokumentenpruefer/scripts) | Validator, technische und statische Regressionstests |
 | [assets/icon.svg](skills/redteam-dokumentenpruefer/assets/icon.svg) | Symbol |
 
 ## Weiterführende Sammlung

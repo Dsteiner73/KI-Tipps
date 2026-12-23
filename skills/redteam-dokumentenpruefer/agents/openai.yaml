@@ -1,8 +1,14 @@
 interface:
-  display_name: "RedTeam-Dokumentenprüfer v1.2"
-  short_description: "Dokumentenprüfung mit Dashboard, CRAP und Korrekturplan"
-  default_prompt: "Prüfe dieses Dokument mit $redteam-dokumentenpruefer und zeige das Freigabe-Dashboard, die Befunde, den CRAP-Test und den Korrekturvorschlag."
-  icon_small: "./assets/icon.svg"
-  icon_large: "./assets/icon.svg"
+  display_name: RedTeam-Dokumentenprüfer v2.1
+  short_description: Dokumentenprüfung mit DSG-Gate, CRAP und Track Changes
+  default_prompt: Prüfe dieses Dokument mit $redteam-dokumentenpruefer und zeige das
+    Freigabe-Dashboard, die Befunde, den CRAP-Test und den Korrekturvorschlag.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
 policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
   allow_implicit_invocation: true

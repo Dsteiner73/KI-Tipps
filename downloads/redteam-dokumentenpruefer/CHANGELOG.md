@@ -1,3 +1,19 @@
+# RedTeam-Dokumentenprüfer v2.1 | 23.12.2026
+
+- DSG-Prüfgates und Freigabe der konkreten Verwendung, mit Trennung von Datenschutz und Informationsschutz.
+- Native Track Changes und verankerte Finding-Kommentare bei jeder autorisierten Änderung; geschützte Revision und separat freigegebene bereinigte Weitergabefassung.
+- Verbindliche fallbezogene Evidenzliste, insbesondere gegen Übertragung von Preisen zwischen Testfällen.
+- Integrierter OOXML-Validator mit Originalhash, Änderungsmanifest, Zuordnung von Revisionen und Kommentaren sowie Rückprojektion auf das Original; Sperre bei FAIL, UNSUPPORTED oder fehlender Verifikation.
+- 36 bisherige Regressionen erneut geprüft, 8 neue Fälle ergänzt; vollständige synthetische Eingaben und technische Regressionstests.
+- Ausgabestruktur mit fünf Abschnitten beibehalten.
+- Lokale Abnahme 44/44 Fälle, 17/17 technische Methoden, 11/11 statische Prüfungen. CONDITIONAL GO für kontrollierte Pilotierung; Cowork und Word Desktop noch nicht nativ getestet.
+
+## Version 2.0 | 23.12.2026
+
+DSG-Prüflogik, verbindliche Track Changes und Finding-Kommentare eingeführt; 36 Regressionen. Isolierte Wiederholungen von RT-07 und RT-36 nach Auffälligkeiten. Technische Redlining-Prüfung zunächst separat; Integration in v2.1.
+
+---
+
 # RedTeam-Dokumentenprüfer v1.2 | 22.12.2026
 
 Eigenständiger Auslieferungsentwurf auf Basis des v1.1-Pakets und der vom Nutzer gelieferten 17 Cowork-Abnahmen. Agentenname bleibt redteam-dokumentenpruefer. Keine Installation oder Repository-Änderung.

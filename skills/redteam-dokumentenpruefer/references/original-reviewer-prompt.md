@@ -1,4 +1,4 @@
-# Angebotsmodul (bereinigte Fassung v1.2)
+# Angebotsmodul (bereinigte Fassung v1.3)
 
 Diese Referenz ist ausschliesslich für Angebote, Offerten und Ausschreibungsantworten anwendbar. Sie ergänzt den allgemeinen Prüfrahmen fachlich. Ausschliesslich SKILL.md und output-dashboard.md bestimmen Freigabereife und Ausgabe. Keine separaten Rang-, Zahlen- oder Teilbewertungen. Die nachfolgenden Fragen sind keine automatischen Pflichtkriterien: an Auftrag, Verfahren, Rechtsraum, Prüfumfang und Schaden anpassen.
 
