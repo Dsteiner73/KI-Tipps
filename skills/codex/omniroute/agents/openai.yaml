@@ -1,0 +1,4 @@
+interface:
+  display_name: "OmniRoute"
+  short_description: "Modelle eines OmniRoute Gateways gezielt nutzen"
+  default_prompt: "Prüfe die verfügbaren Modelle meines konfigurierten OmniRoute Gateways."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Karpathy ML"
+  short_description: "ML-Experimente mit messbaren Ergebnissen planen"
+  default_prompt: "Plane für dieses ML-Projekt ein kleines Experiment mit klarer Vergleichsmessung."

@@ -1,11 +1,13 @@
 # Codex Skills für ChatGPT und Codex
 
-Zwei eigenständige Skills für die Arbeit mit Projektdateien. Beide enthalten eine SKILL.md, UI-Metadaten, eine Anleitung und ein Python-Skript ohne zusätzliche Paketabhängigkeiten.
+Vier eigenständige Skills für die Arbeit mit Projekten und KI-Werkzeugen. Jeder enthält eine SKILL.md, UI-Metadaten, eine Anleitung und ein Python-Skript ohne zusätzliche Paketabhängigkeiten.
 
 | Skill | Funktion |
 | --- | --- |
 | [Graphify Projekt](graphify-projekt/SKILL.md) | Macht Python-Importe und relative Markdown-Verweise als Graph mit Fundstellen sichtbar. Berücksichtigt vorhandene Graphify-Ausgaben. |
 | [Projektgedächtnis](projektgedaechtnis/SKILL.md) | Speichert bestätigte Entscheidungen und offene Punkte im gewählten Projekt und sucht sie mit Datum und Quelle wieder. |
+| [OmniRoute](omniroute/SKILL.md) | Fragt Modelle eines konfigurierten Gateways ab und sendet auf Wunsch eine Nachricht an ein gewähltes Modell. |
+| [Karpathy ML](karpathy-ml/SKILL.md) | Plant reproduzierbare ML-Experimente und vergleicht gepaarte Messwerte mit einer Baseline. |
 
 ## In Codex verwenden
 
@@ -15,12 +17,23 @@ Kopiere aus der Wurzel dieses Repositorys die gewünschten Skill-Ordner nach `~/
 mkdir -p ~/.agents/skills
 cp -R skills/codex/graphify-projekt ~/.agents/skills/
 cp -R skills/codex/projektgedaechtnis ~/.agents/skills/
+cp -R skills/codex/omniroute ~/.agents/skills/
+cp -R skills/codex/karpathy-ml ~/.agents/skills/
 ```
 
 Beispielaufträge
 
 - «Nutze $graphify-projekt und zeige die belegten Abhängigkeiten von billing.py.»
 - «Nutze $projektgedaechtnis und fasse die letzten Entscheidungen mit Quellen zusammen.»
+
+Weitere Aufrufe
+
+- «$omniroute Zeige die verfügbaren Modelle meines Gateways.»
+- «$karpathy-ml Plane ein Experiment zur Verbesserung des Validierungsverlusts.»
+
+OmniRoute benötigt eine erreichbare Instanz und die Umgebungsvariablen OMNIROUTE_URL und bei Bedarf OMNIROUTE_KEY. Die Anleitung im Skill erklärt die Schnittstelle. Die Nachricht an ein Modell kann Kosten verursachen.
+
+Karpathy ML orientiert sich an [Karpathys Autoresearch](https://github.com/karpathy/autoresearch). Der Skill enthält kein Trainingssystem. Der Vergleich verwendet gleiche Metriken, Datensplits, Budgets und Seeds.
 
 ## In ChatGPT verwenden
 

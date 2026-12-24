@@ -10,6 +10,8 @@ Wie erteilst du einer KI einen klaren Auftrag? Woran erkennst du, ob das Ergebni
 
 - [Graphify Projekt](skills/codex/graphify-projekt/SKILL.md) erschliesst belegbare Beziehungen in Projektdateien.
 - [Projektgedächtnis](skills/codex/projektgedaechtnis/SKILL.md) hält bestätigte Entscheidungen und offene Punkte mit Quellen fest.
+- [OmniRoute](skills/codex/omniroute/SKILL.md) nutzt ein konfiguriertes KI-Gateway.
+- [Karpathy ML](skills/codex/karpathy-ml/SKILL.md) unterstützt messbare ML-Experimente.
 
 ## Der KI-Stack mit sechs Fähigkeiten
 
