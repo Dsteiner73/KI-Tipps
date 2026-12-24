@@ -1,0 +1,4 @@
+interface:
+  display_name: "Projektgedächtnis"
+  short_description: "Projektentscheidungen gezielt speichern und finden"
+  default_prompt: "Lies das Projektgedächtnis und fasse die relevanten Entscheidungen zusammen."

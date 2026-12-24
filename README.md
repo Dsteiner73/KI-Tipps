@@ -4,6 +4,13 @@ Wie erteilst du einer KI einen klaren Auftrag? Woran erkennst du, ob das Ergebni
 
 **In fünf Minuten ausprobieren** Öffne die [sechs Grundregeln](grundlagen/prompting.md), kopiere den Auftrag zur Bibliothek und vergleiche die Antwort mit dem Beispiel. Für die [Gegenprobe](tipps/ki-widerspruch.md) brauchst du ebenfalls keine eigenen Daten.
 
+## Codex Skills für ChatGPT und Codex
+
+[Zur Kategorie Codex](skills/codex/README.md) mit Installation und Beispielen.
+
+- [Graphify Projekt](skills/codex/graphify-projekt/SKILL.md) erschliesst belegbare Beziehungen in Projektdateien.
+- [Projektgedächtnis](skills/codex/projektgedaechtnis/SKILL.md) hält bestätigte Entscheidungen und offene Punkte mit Quellen fest.
+
 ## Der KI-Stack mit sechs Fähigkeiten
 
 Herzlichen Dank an **Roger Basler de Roca** für die Idee hinter diesem Lernpfad. Seine [High-Five-Methode](https://rogerbasler.ch/welche-ki-tools-brauchen-kmu-wirklich/) beschreibt fünf Fähigkeiten. Ich ergänze für KI-Tipps **Verify** als sechste Fähigkeit. Die Prüfung begleitet jeden Arbeitsschritt, von der ersten Notiz bis zur Freigabe.

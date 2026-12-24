@@ -1,0 +1,4 @@
+interface:
+  display_name: "Graphify Projekt"
+  short_description: "Projektwissen als belegbaren Graphen erschliessen"
+  default_prompt: "Analysiere dieses Projekt mit Graphify Projekt und belege die Beziehungen mit Fundstellen."
